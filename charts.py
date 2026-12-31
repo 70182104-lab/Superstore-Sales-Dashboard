@@ -2,6 +2,8 @@ import matplotlib.pyplot as plt
 import seaborn as sns
 import plotly.express as px
 
+plt.style.use("dark_background")
+
 PALETTE = ["#6F42C1", "#007BFF", "#0DCAF0", "#17A2B8"]
 sns.set_palette(PALETTE)
 
