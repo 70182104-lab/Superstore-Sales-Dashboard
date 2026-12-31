@@ -73,7 +73,7 @@ def sales_box_plot(df):
 def correlation_heatmap(df):
     fig, ax = plt.subplots(figsize=(7, 4))
     corr = df[["Sales", "Quantity", "Discount", "Profit"]].corr()
-    sns.heatmap(corr, annot=True, cmap="mako_r", fmt=".2f", ax=ax)
+    sns.heatmap(corr, annot=True, cmap="mako_r", fmt=".2f", vmin=-0.6, ax=ax)
     ax.set_title("Correlation Heatmap")
     plt.tight_layout()
     return fig
